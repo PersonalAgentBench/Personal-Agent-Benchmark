@@ -135,6 +135,10 @@ for evaluating agents. To have content removed, open an issue.
 - [docs/deploy.md](docs/deploy.md): replay and task images, what a platform running replays must ensure
 - [demo/README.md](demo/README.md): a minimal agent (pi with browser-use) run against a task replay
 
+## Maintained by
+
+Published by [Personal Agent Bench](https://personalagentbench.com/), maintained by the [Zentor](https://zentor.ai/) team.
+
 ## License
 
 Not decided yet.
